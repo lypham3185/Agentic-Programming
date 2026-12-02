@@ -8,6 +8,12 @@ This application helps students prepare for ECE 3310 Data Structures through sho
 
 [Agentic-Programming on GitHub](https://github.com/lypham3185/Agentic-Programming)
 
+## Project scope and learning objectives
+
+The first milestone deliberately limits the platform to a console application and four foundational topics. This keeps the project achievable for the progress demo while leaving clear extension points for randomized question sets, visual explanations, and additional ECE 3310 topics.
+
+By completing a session, a learner should be able to identify a data structure's defining behavior, recognize common operations, and connect a simple operation to its asymptotic complexity.
+
 ## Design
 
 The CLI accepts a topic, question count, and optional random seed. It displays each question, validates the answer choice, evaluates the response, explains the result, and reports score plus review recommendations.
