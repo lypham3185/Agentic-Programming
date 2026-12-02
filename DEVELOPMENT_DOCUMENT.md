@@ -45,6 +45,15 @@ The console interface is also intentional. It demonstrates the domain model with
 3. **Tester** runs or statically verifies tests and writes `TEST_REPORT.md`.
 4. The student reviews the reports, decides whether revisions are needed, and repeats the cycle.
 
+### Evidence produced by the pipeline
+
+- `AGENT_LOG.md` records the Developer's implementation milestone.
+- `AGENT_EVALUATION.md` records the Evaluator's initial findings and follow-up approval.
+- `TEST_REPORT.md` records the runtime environment and the final result of 10 passing tests.
+- `images/demo-successful-run.png` records a live four-question session with a 4/4 score.
+
+These artifacts make the programmer-in-the-loop decisions reviewable instead of treating the agent output as an unverified answer.
+
 ## Validation
 
 The test suite covers answer normalization, invalid answers, required-field validation, deterministic sampling, correct and incorrect scoring, weak-topic recommendations, and empty selections.
