@@ -4,6 +4,10 @@
 
 This application helps students prepare for ECE 3310 Data Structures through short multiple-choice quizzes on stacks, queues, linked lists, and Big-O analysis. It is inspired by the topic organization of [NeetCode](https://neetcode.io/roadmap).
 
+## GitHub repository
+
+[Agentic-Programming on GitHub](https://github.com/lypham3185/Agentic-Programming)
+
 ## Design
 
 The CLI accepts a topic, question count, and optional random seed. It displays each question, validates the answer choice, evaluates the response, explains the result, and reports score plus review recommendations.
