@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "C:\\Users\\3185t\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "terminal.integrated.env.windows": {
+    "PATH": "C:\\Users\\3185t\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\3185t\\AppData\\Local\\Programs\\Python\\Python313\\Scripts;${env:PATH}"
+  },
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestArgs": ["tests"]
+}
