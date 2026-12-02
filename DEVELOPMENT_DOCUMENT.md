@@ -32,6 +32,12 @@ Failure conditions are handled by rejecting blank required question fields, retu
 
 This applies SRP by keeping data, retrieval, evaluation, progress, and orchestration separate. It applies ISP through the focused `QuestionSource` interface, allowing another provider to replace the in-memory bank.
 
+### Design decisions and alternatives
+
+The platform uses multiple-choice questions in the first release because answer evaluation is deterministic and easy to test. A free-response system would provide richer practice but would require a more complex grading policy and could make correctness difficult to validate. The `QuestionSource` interface keeps that future change isolated: a file-backed or API-backed source can be added without rewriting the session controller.
+
+The console interface is also intentional. It demonstrates the domain model without making the lab dependent on a web framework. A graphical interface can be added later as another client of the same application classes.
+
 ## Agent pipeline
 
 1. **Developer** implements a feature and records changes in `AGENT_LOG.md`.
