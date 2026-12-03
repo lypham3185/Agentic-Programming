@@ -10,7 +10,7 @@ This application helps students prepare for ECE 3310 Data Structures through sho
 
 ## Project scope and learning objectives
 
-The first milestone deliberately limits the platform to a console application and four foundational topics. It now includes 16 built-in questions, seeded question ordering, and randomized answer-choice ordering while preserving the correct answer. This keeps the project achievable for the progress demo while leaving clear extension points for visual explanations and additional ECE 3310 topics.
+The first milestone deliberately limits the platform to a console application and four foundational topics. It now includes 20 built-in questions—five per topic—plus seeded question ordering and randomized answer-choice ordering while preserving the correct answer. This keeps the project achievable for the progress demo while leaving clear extension points for visual explanations and additional ECE 3310 topics.
 
 By completing a session, a learner should be able to identify a data structure's defining behavior, recognize common operations, and connect a simple operation to its asymptotic complexity.
 

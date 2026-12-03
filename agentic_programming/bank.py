@@ -67,4 +67,8 @@ def sample_questions() -> QuestionBank:
         Question("list-4", "linked lists", "Which linked-list operation may require traversing the list?", ("A) access by index", "B) compare two values", "C) update a known reference", "D) check whether head exists"), "A", "Accessing an index usually requires walking from the head."),
         Question("big-o-3", "big-o", "What is the complexity of scanning every item once?", ("A) O(1)", "B) O(log n)", "C) O(n)", "D) O(n²)"), "C", "One visit per item grows linearly with input size."),
         Question("big-o-4", "big-o", "Which complexity grows fastest for large n?", ("A) O(log n)", "B) O(n)", "C) O(n log n)", "D) O(n²)"), "D", "Quadratic growth eventually exceeds logarithmic, linear, and n-log-n growth."),
+        Question("stack-5", "stacks", "Which real-world process is commonly modeled by a stack?", ("A) printer queue", "B) undo history", "C) customer line", "D) network broadcast"), "B", "Undo operations commonly remove the most recent action first."),
+        Question("queue-5", "queues", "Which real-world process is commonly modeled by a queue?", ("A) browser back button", "B) function call stack", "C) people waiting in line", "D) nested parentheses"), "C", "People in a line are served in the order they arrive."),
+        Question("list-5", "linked lists", "What usually terminates a singly linked list?", ("A) a head loop", "B) a null next reference", "C) a sorted tail", "D) a queue marker"), "B", "The final node normally points to null to mark the end."),
+        Question("big-o-5", "big-o", "What is the complexity of reading an array element by index?", ("A) O(1)", "B) O(log n)", "C) O(n)", "D) O(n²)"), "A", "Arrays support direct indexed access in constant time."),
     ])

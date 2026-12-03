@@ -35,7 +35,7 @@ tests\\test_platform.py ........... [100%]
 11 passed in 0.10s
 ```
 
-After the evaluator review, the implementation was updated with required-field validation, invalid-choice handling, weak-topic recommendations, randomized answer choices, 16 built-in questions, and additional failure-case tests. The complete test suite now passes with 11 tests.
+After the evaluator review, the implementation was updated with required-field validation, invalid-choice handling, weak-topic recommendations, randomized answer choices, 20 built-in questions, and additional failure-case tests. The complete test suite now passes with 11 tests.
 
 To complete runtime verification, install Python 3.10+ and pytest, then run:
 

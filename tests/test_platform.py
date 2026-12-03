@@ -29,7 +29,8 @@ def test_question_rejects_blank_required_fields(field):
 
 def test_bank_filters_and_samples_deterministically():
     bank = sample_questions()
-    assert len(bank.questions("queues")) == 4
+    assert len(bank.questions()) == 20
+    assert len(bank.questions("queues")) == 5
     assert [q.id for q in bank.sample(3, seed=7)] == [q.id for q in bank.sample(3, seed=7)]
 
 
