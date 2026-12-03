@@ -10,7 +10,7 @@ This application helps students prepare for ECE 3310 Data Structures through sho
 
 ## Project scope and learning objectives
 
-The first milestone deliberately limits the platform to a console application and four foundational topics. This keeps the project achievable for the progress demo while leaving clear extension points for randomized question sets, visual explanations, and additional ECE 3310 topics.
+The first milestone deliberately limits the platform to a console application and four foundational topics. It now includes 16 built-in questions, seeded question ordering, and randomized answer-choice ordering while preserving the correct answer. This keeps the project achievable for the progress demo while leaving clear extension points for visual explanations and additional ECE 3310 topics.
 
 By completing a session, a learner should be able to identify a data structure's defining behavior, recognize common operations, and connect a simple operation to its asymptotic complexity.
 
@@ -37,6 +37,8 @@ This applies SRP by keeping data, retrieval, evaluation, progress, and orchestra
 The platform uses multiple-choice questions in the first release because answer evaluation is deterministic and easy to test. A free-response system would provide richer practice but would require a more complex grading policy and could make correctness difficult to validate. The `QuestionSource` interface keeps that future change isolated: a file-backed or API-backed source can be added without rewriting the session controller.
 
 The console interface is also intentional. It demonstrates the domain model without making the lab dependent on a web framework. A graphical interface can be added later as another client of the same application classes.
+
+Each run accepts an optional `--seed` so a demo can be reproducible while still producing a different randomized session when the seed changes.
 
 ## Agent pipeline
 

@@ -29,8 +29,14 @@ def test_question_rejects_blank_required_fields(field):
 
 def test_bank_filters_and_samples_deterministically():
     bank = sample_questions()
-    assert len(bank.questions("queues")) == 2
+    assert len(bank.questions("queues")) == 4
     assert [q.id for q in bank.sample(3, seed=7)] == [q.id for q in bank.sample(3, seed=7)]
+
+
+def test_randomized_choices_keep_the_correct_answer_valid():
+    bank = sample_questions()
+    for question in bank.sample(12, seed=11):
+        assert any(choice.startswith(question.answer + ")") for choice in question.choices)
 
 
 def test_session_records_progress():

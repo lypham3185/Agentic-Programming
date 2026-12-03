@@ -30,12 +30,12 @@ Runtime verification completed successfully in VS Code on Windows:
 
 ```text
 platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0
-collected 10 items
-tests\\test_platform.py .......... [100%]
-10 passed in 0.25s
+collected 11 items
+tests\\test_platform.py ........... [100%]
+11 passed in 0.10s
 ```
 
-After the evaluator review, the implementation was updated with required-field validation, invalid-choice handling, weak-topic recommendations, and additional failure-case tests. The complete test suite now passes.
+After the evaluator review, the implementation was updated with required-field validation, invalid-choice handling, weak-topic recommendations, randomized answer choices, 16 built-in questions, and additional failure-case tests. The complete test suite now passes with 11 tests.
 
 To complete runtime verification, install Python 3.10+ and pytest, then run:
 

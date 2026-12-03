@@ -4,4 +4,5 @@
 - Added eight built-in questions covering stacks, queues, linked lists, and Big-O. The bank supports topic filtering and seeded sampling for reproducible sessions.
 - Added pytest coverage for answer normalization, question selection, and session progress.
 - Incorporated evaluator feedback with required-field validation, invalid-choice handling, weak-topic recommendations, and failure-case tests.
+- Expanded the study bank to 16 questions and added seeded randomization for both question order and answer-choice order.
 - Run from this directory with `python main.py --topic all --count 4`; run tests with `python -m pytest`.

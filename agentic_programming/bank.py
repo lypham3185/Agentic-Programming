@@ -32,7 +32,20 @@ class QuestionBank(QuestionSource):
             return []
         rng = random.Random(seed)
         rng.shuffle(available)
-        return available[:count]
+        selected = available[:count]
+        randomized: list[Question] = []
+        for question in selected:
+            choices = list(question.choices)
+            correct_text = next(choice.split(")", 1)[1].strip() for choice in choices
+                                     if choice.split(")", 1)[0].strip().upper() == question.answer.strip().upper())
+            rng.shuffle(choices)
+            letters = "ABCD"
+            relabeled = tuple(f"{letters[index]}) {choice.split(')', 1)[1].strip()}" for index, choice in enumerate(choices))
+            new_answer = letters[next(index for index, choice in enumerate(relabeled)
+                                      if choice.split(')', 1)[1].strip() == correct_text)]
+            randomized.append(Question(question.id, question.topic, question.prompt, relabeled,
+                                       new_answer, question.explanation))
+        return randomized
 
 
 def sample_questions() -> QuestionBank:
@@ -46,4 +59,12 @@ def sample_questions() -> QuestionBank:
         Question("list-2", "linked lists", "With a reference to the node before a target, insertion in a linked list is typically...", ("A) O(1)", "B) O(log n)", "C) O(n)", "D) O(n²)"), "A", "Updating a small number of references is constant time once the position is known."),
         Question("big-o-1", "big-o", "What does Big-O notation describe?", ("A) exact runtime in seconds", "B) asymptotic growth", "C) memory addresses", "D) compiler version"), "B", "Big-O captures how resource use grows as input size increases."),
         Question("big-o-2", "big-o", "What is the complexity of binary search on a sorted array?", ("A) O(1)", "B) O(log n)", "C) O(n)", "D) O(n log n)"), "B", "Each comparison halves the remaining search space."),
+        Question("stack-3", "stacks", "Which stack operation removes the top item?", ("A) push", "B) peek", "C) pop", "D) enqueue"), "C", "Pop removes and returns the item at the top of a stack."),
+        Question("stack-4", "stacks", "What does peek do on a stack?", ("A) removes every item", "B) views the top item", "C) sorts the stack", "D) adds to the bottom"), "B", "Peek examines the top item without removing it."),
+        Question("queue-3", "queues", "Which principle does a standard queue follow?", ("A) LIFO", "B) FIFO", "C) random order", "D) priority only"), "B", "A queue is First In, First Out."),
+        Question("queue-4", "queues", "What is the usual complexity of dequeue with a front pointer?", ("A) O(1)", "B) O(log n)", "C) O(n)", "D) O(n²)"), "A", "Removing from the tracked front is constant time."),
+        Question("list-3", "linked lists", "What does the head reference identify?", ("A) last node", "B) first node", "C) middle node", "D) largest node"), "B", "The head points to the first node in the linked list."),
+        Question("list-4", "linked lists", "Which linked-list operation may require traversing the list?", ("A) access by index", "B) compare two values", "C) update a known reference", "D) check whether head exists"), "A", "Accessing an index usually requires walking from the head."),
+        Question("big-o-3", "big-o", "What is the complexity of scanning every item once?", ("A) O(1)", "B) O(log n)", "C) O(n)", "D) O(n²)"), "C", "One visit per item grows linearly with input size."),
+        Question("big-o-4", "big-o", "Which complexity grows fastest for large n?", ("A) O(log n)", "B) O(n)", "C) O(n log n)", "D) O(n²)"), "D", "Quadratic growth eventually exceeds logarithmic, linear, and n-log-n growth."),
     ])
