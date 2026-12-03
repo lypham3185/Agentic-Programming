@@ -37,6 +37,8 @@ tests\\test_platform.py ........... [100%]
 
 After the evaluator review, the implementation was updated with required-field validation, invalid-choice handling, weak-topic recommendations, randomized answer choices, 20 built-in questions, and additional failure-case tests. The complete test suite now passes with 11 tests.
 
+An adaptive-review smoke test also confirmed that a missed queue question produces a follow-up question from the queue topic.
+
 To complete runtime verification, install Python 3.10+ and pytest, then run:
 
 ```text

@@ -5,4 +5,5 @@
 - Added pytest coverage for answer normalization, question selection, and session progress.
 - Incorporated evaluator feedback with required-field validation, invalid-choice handling, weak-topic recommendations, and failure-case tests.
 - Expanded the study bank to 20 questions—five per topic—and added seeded randomization for both question order and answer-choice order.
+- Added optional adaptive review mode that creates a follow-up set focused on topics missed in the first set.
 - Run from this directory with `python main.py --topic all --count 4`; run tests with `python -m pytest`.

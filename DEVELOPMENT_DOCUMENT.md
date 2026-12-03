@@ -40,6 +40,8 @@ The console interface is also intentional. It demonstrates the domain model with
 
 Each run accepts an optional `--seed` so a demo can be reproducible while still producing a different randomized session when the seed changes.
 
+The optional `--adaptive-review` mode adds a follow-up set focused on topics answered incorrectly in the first set. It selects new questions from those topics when available and falls back to missed questions if the topic has no unused questions.
+
 ## Agent pipeline
 
 1. **Developer** implements a feature and records changes in `AGENT_LOG.md`.
